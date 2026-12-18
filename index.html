@@ -93,7 +93,7 @@ aside{display:flex;flex-direction:column;gap:1.2vh;min-height:0}
 </div>
 <script>
 const W=1280,HH=860;
-const bands=[[8,92,'Who we protect and serve'],[104,108,'Front doors: where people meet us'],[226,316,''],[556,128,'Intelligence: one data core, many views'],[698,96,'Supply and commerce rails']];
+const bands=[[8,92,'Who we serve'],[104,108,'Front doors: where people meet us'],[226,316,''],[556,128,'Intelligence: one data core, many views'],[698,96,'Supply and commerce rails']];
 const pillars=[[165,'Educate','teach the signs'],[485,'Equip','supply the tools'],[805,'Accredit','train and accredit'],[1115,'Report','defend and respond']];
 const N=[
 ['aud_people',115,58,190,'aud','People on a night out','students, young people 13-18, parents',null,'Individuals and families. They get the safety app, SpikeStixx tests, WolfStik and the know-the-signs education.'],
@@ -166,7 +166,7 @@ const all=document.createElement('button');all.className='jb on';all.innerHTML='
 J.forEach(([t],i)=>{const b=document.createElement('button');b.className='jb';b.innerHTML='<kbd>'+(i+1)+'</kbd>'+t;b.onclick=()=>{stopPresent();show(i)};btns.push(b);jbar.appendChild(b)});
 function setBtn(i){btns.forEach((b,k)=>b.classList.toggle('on',k===i));all.classList.toggle('on',i===-1)}
 function show(i){curJ=i;setBtn(i);if(i<0){cur=null;clr();intro();return}cur='j';const [t,e,steps]=J[i];hl(e);panel.innerHTML='<h3>Journey '+(i+1)+': <em>'+t+'</em></h3><ol>'+steps.map(s=>'<li>'+s+'</li>').join('')+'</ol>'}
-function intro(){panel.innerHTML='<h3>How it all connects</h3><p><b>Front doors</b> bring people in: counterspike.com sells and teaches, party-safe.com signs up the coalition, the Supporters Wall shows who stands with us, and the Safety App protects people on the night.</p><p><b>Four pillars</b> deliver what we supply. <b>One data core</b> joins it all: the Coalition Dashboard gives every partner their view, and the Command Centre and Command Wall run the business. <b>Commerce rails</b> get products to 41 countries and onto shelves.</p><p class="cx">The flywheel: every app user is a safety signal, every \u201cAsk them to get accredited\u201d tap is a venue lead, every report sharpens the hotspot map, and every hotspot shows where to educate, stock and accredit next.</p>'}
+function intro(){panel.innerHTML='<h3>How it all connects</h3><p><b>Front doors</b> bring people in: counterspike.com sells and teaches, party-safe.com signs up the coalition, the Supporters Wall shows who stands with us, and the Safety App supports people on the night.</p><p><b>Four pillars</b> deliver what we supply. <b>One data core</b> joins it all: the Coalition Dashboard gives every partner their view, and the Command Centre and Command Wall run the business. <b>Commerce rails</b> get products to 41 countries and onto shelves.</p><p class="cx">The flywheel: every app user is a safety signal, every \u201cAsk them to get accredited\u201d tap is a venue lead, every report sharpens the hotspot map, and every hotspot shows where to educate, stock and accredit next.</p>'}
 show(-1);
 // present mode
 const app=document.getElementById('app'),pb=document.getElementById('presentBtn'),bar=document.getElementById('bar');let timer=null,t0=0;const DUR=14000;
